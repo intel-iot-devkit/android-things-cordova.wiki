@@ -2,7 +2,4 @@ Cordova on Android Things allows developers to use standard web technologies suc
 
 This project will be a repository for sample code that combines Cordova, plugins and UPM/MRAA for IO programming on Android Things devices. See also https://github.com/intel-iot-devkit/android-things-samples for more information on writing UPM/MRAA Java programs for Android Things.
 
-![](https://cordova.apache.org/static/img/guide/cordovaapparchitecture.png)
-
-[diagram credit: https://cordova.apache.org/docs/en/latest/guide/overview/index.html]
-
+![Cordova for Things Architecture](https://github.com/intel-iot-devkit/android-things-cordova/blob/master/Documentation/Cordova_Things_Architecture.jpg)
