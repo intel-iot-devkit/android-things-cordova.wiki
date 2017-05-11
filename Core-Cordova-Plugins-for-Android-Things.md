@@ -1,3 +1,1 @@
-Not all Core plugins are (yet) working on Android things. This table provides the current status of the core plugins:
-
-[insert table]
+Not all Core plugins are (yet) working on Android things. The follow markdown page has the current status and will be updated as additional plugins become available: https://github.com/intel-iot-devkit/android-things-cordova/blob/master/plugins_status.md.
